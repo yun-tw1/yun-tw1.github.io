@@ -18,7 +18,7 @@ summary: "信託受託人不論有無信託收入，均須辦理年度申報；1
 
 ## 法律依據
 
-- [所得稅法 第92條之1](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0340003&flno=92-1)：本次已核對全國法規資料庫官方條文，信託財產目錄、收支計算表與相關所得、扣繳資料須依規定格式列單申報。
+- [所得稅法 第92條之1](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0340003&flno=92-1)
 
 ## 官方範例、計算與說明
 
