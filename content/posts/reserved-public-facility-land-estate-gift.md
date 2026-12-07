@@ -38,11 +38,6 @@ summary: "死亡前2年贈與法定親屬的財產原則併入遺產；贈與時
 - 官方原始連結：[財政部中區國稅局](https://www.ntbca.gov.tw/singlehtml/3c844e426e9c4b5ebcaaa18694d7e230?cntId=beccba80af4f4b5ea87d949eedbcccaa#gsc.tab=0)
 - 函令日期查核：[財政部主管法規共用系統GL006756](https://law-out.mof.gov.tw/LawContent.aspx?id=GL006756&media=print)
 
-## 文章日期
-
-- 本次來源未另載發布日期。
-- 本次官方來源更新日：2026-11-19
-- 本站首次發布日：2026-12-03
-- 本站更新日：2026-12-03
+{{< article-dates >}}
 
 > **法律適用備註：**本文整理所列官方來源的案例與說明；個別交易仍應依適用年度、交易事實及當時有效法令判斷。
